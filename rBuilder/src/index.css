@@ -1,0 +1,9 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "EB Garamond", serif;
+}
+h1, h2, h3, .brand, .art-title { font-family: "Playfair Display", serif; }
+body { background: #faf6ef; color: #2a2420; }
+a { color: inherit; }
